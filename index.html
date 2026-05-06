@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body onload="checkAuth(); showUser()">
+
+<div class="navbar">
+  <h2>Store</h2>
+  <div>
+    <span id="userName"></span>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart</a>
+    <a href="admin.html">Admin</a>
+    <button onclick="logout()">Logout</button>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Products</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>T-Shirt</h3>
+      <p>$20</p>
+      <div class="btn" onclick="addToCart(1)">Add to Cart</div>
+    </div>
+
+    <div class="card">
+      <h3>Jacket</h3>
+      <p>$50</p>
+      <div class="btn" onclick="addToCart(2)">Add to Cart</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

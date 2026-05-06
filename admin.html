@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body onload="checkAuth(); loadProducts()">
+
+<div class="navbar">
+  <h2>Admin Dashboard</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <button onclick="logout()">Logout</button>
+  </div>
+</div>
+
+<div class="container">
+
+  <h3>Add Product</h3>
+  <input id="pname" placeholder="Name">
+  <input id="pprice" placeholder="Price">
+  <button onclick="addProduct()">Add</button>
+
+  <h3>Products</h3>
+
+  <table id="productTable">
+    <tr>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Action</th>
+    </tr>
+  </table>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>                                                                 
+</head>
+
+<body onload="checkAuth(); loadCart()">
+
+<div class="navbar">
+  <h2>Cart</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <button onclick="logout()">Logout</button>
+  </div>
+</div>
+
+<div class="container">
+
+  <table id="cartTable"></table>
+
+  <h3 id="total"></h3>
+
+  <button onclick="window.location='checkout.html'">Checkout</button>
+
+</div>
+
+</body>
+</html>
